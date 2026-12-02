@@ -18,7 +18,31 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500&display=swap');
 
+   .ribbon-container {
+    position: relative;
+    overflow: hidden;
+}
 
+.ribbon {
+    position: absolute;
+    top: 20px;
+    right: -60px;
+    width: 200px;
+    text-align: center;
+    
+    background: linear-gradient(45deg, #d4af37, #ffd700);
+    color: #000;
+    
+    font-weight: bold;
+    font-size: 14px;
+    padding: 8px 0;
+
+    transform: rotate(45deg);
+    
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    letter-spacing: 1px;
+    z-index: 10;
+}
 
 html,
 body {
@@ -1168,10 +1192,12 @@ background: transparent;
          <div class="col-lg-3 col-md-6 col-xs-6">
           <div class="guard-of">
             <a href="4001.html">
+                    <div class="d-img ribbon-container">
+    <span class="ribbon">VENDIDO</span>
              <img class="img img-responsive"
                    src="cms/20/1.jpg"
                     />
-              <b>Bmw C 400 x 1 2021<br>$87,600.00</b>
+ </div>              <b>Bmw C 400 x 1 2021<br>$87,600.00</b>
             </a>
           </div>
         </div>
@@ -1201,9 +1227,11 @@ background: transparent;
          <div class="col-lg-3 col-md-6 col-xs-6">
           <div class="guard-of">
             <a href="ce400.html">
-             <img class="img img-responsive"
+ <div class="d-img ribbon-container">
+    <span class="ribbon">VENDIDO</span>
+                  <img class="img img-responsive"
                    src="cms/24/1.jpg"
-                    />
+                    /> </div>
               <b>Bmw Ce 04 2022<br>$124,100.00</b>
             </a>
           </div>
